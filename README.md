@@ -12,7 +12,7 @@ I'm Abhinav, a full-stack TypeScript developer in Chennai, India. I build whole 
 
 ### [Ledgerline](https://github.com/Abhinav-t04/ledgerline)
 
-<a href="https://github.com/Abhinav-t04/ledgerline"><img src="https://raw.githubusercontent.com/Abhinav-t04/ledgerline/main/docs/screens/hero-dark.png" alt="Ledgerline overview screen with portfolio value and gains"></a>
+<a href="https://github.com/Abhinav-t04/ledgerline"><img src="https://raw.githubusercontent.com/Abhinav-t04/ledgerline/abhinav-main/docs/screens/hero-dark.png" alt="Ledgerline overview screen with portfolio value and gains"></a>
 
 A private crypto gains and tax workspace. Import exchange CSVs and wallet history into one ledger, compare FIFO, LIFO, HIFO and average cost with a lot-by-lot audit trail, get India VDA tax figures, and backtest DCA against a lump sum. Trades stay in the browser, encrypted if you want.
 
