@@ -17,6 +17,7 @@ React, TypeScript, Vite, and a seeded game engine with 119 tests, balanced over 
 ## Work in progress
 
 - **[Ledgerline](https://github.com/Abhinav-t04/ledgerline):** a private crypto gains and tax workspace. One ledger from exchange CSVs and wallets, FIFO, LIFO, HIFO and average cost side by side, and India VDA tax figures, kept in the browser. Next.js and TypeScript. Still growing.
+- **[social-rs](https://github.com/Abhinav-t04/social-rs):** a PHP-to-Rust port of a self-hosted social network engine. Feeds, messaging, groups, forums, media and an admin panel as one Rust web server (Axum, SQLx, Tokio), with deny-by-default access control and a 123-test black-box QA suite. Source private while it is unfinished.
 - **Heirloom** (private for now): a free offline crypto estate kit that seals wallet secrets into K-of-N share cards for families. React, Web Crypto, Shamir's secret sharing.
 
 ## What I work with
