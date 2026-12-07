@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/neon-sign.svg" width="100%" alt="Abhinav. Aspiring full-stack developer, open to remote entry-level roles. Chennai.">
+  <img src="assets/sunset-sign.svg" width="100%" alt="Abhinav, in neon over a Chennai sunset: temple gopuram, Central Station clock tower, Marina lighthouse and palms. Aspiring full-stack developer, open to remote entry-level roles.">
 </p>
 
 I'm Abhinav, an aspiring full-stack TypeScript developer in Chennai, India. I build whole products: the interface, the API, the data model, and the tests that prove it all works. I'm looking for entry-level remote roles in full-stack development, and I'm just as open to other entry-level roles where I can learn.
