@@ -14,6 +14,7 @@ I'm Abhinav, a full-stack developer in Chennai, open to entry-level remote roles
 
 ### December 2026
 
+- Added a live local map to social-rs: nearby events, road warnings and small gigs, with friendships that start by meeting in person.
 - Added a drag-and-drop page builder to social-rs, so admins can rearrange pages and make new ones without code.
 - Ran a security review of social-rs and fixed the serious findings.
 - Released [Gaffer](https://abhinav-t04.github.io/gaffer/), a comic football manager you can play in your browser.
