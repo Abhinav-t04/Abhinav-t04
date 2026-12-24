@@ -14,6 +14,7 @@ I'm Abhinav, a full-stack developer in Chennai, open to entry-level remote roles
 
 ### December 2026
 
+- Added project teams, confirmed work records and skill matching to social-rs, in English and four South Indian languages.
 - Added a live local map to social-rs: nearby events, road warnings and small gigs, with friendships that start by meeting in person.
 - Added a drag-and-drop page builder to social-rs, so admins can rearrange pages and make new ones without code.
 - Ran a security review of social-rs and fixed the serious findings.
